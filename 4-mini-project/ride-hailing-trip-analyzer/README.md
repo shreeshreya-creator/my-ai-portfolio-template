@@ -2,7 +2,7 @@
 
 Streamlit app that analyses ride-hailing trips and writes an AI operations brief backed by pandas statistics.
 
-**Live app:** _paste your Streamlit Community Cloud link here_
+**Live app:** http://localhost:8501/#4-ai-operations-brief
 
 ## 1. Problem and dataset source
 Operations analysts need demand peaks, fare patterns and service issues from raw trip data.
